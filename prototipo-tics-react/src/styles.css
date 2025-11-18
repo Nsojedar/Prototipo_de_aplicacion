@@ -1,0 +1,8 @@
+:root{
+  --brand:#6f42c1;
+}
+body{background:#f7f7fb;}
+.navbar-brand{font-weight:700; letter-spacing:.3px;}
+.card{border-radius:1rem;}
+.btn-brand{background:var(--brand); color:white;}
+.btn-brand:hover{opacity:.9; color:white;}
